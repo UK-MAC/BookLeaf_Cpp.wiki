@@ -13,4 +13,4 @@ This table lists various input decks and the expected summary results.
 | sedov_lag_small | 334          | 1.004013001e+00 | 1.7988e-01      | 6.6821e-02     | 2.4670e-01       | n/a            |
 | sedov_eul_small | 489          | 1.002728225e+00 | 1.1059e-01      | 4.6590e-02     | 1.5718e-01       | n/a            |
 | noh_small       | 3748         | 6.001546922e-01 | 2.5679e-01      | 1.3569e-01     | 3.9248e-01       | n/a            |
-| noh_large       | 75869        |                 | 2.5154e-01      | 1.4115e-01     | 3.9269e-01       | n/a            |
+| noh_large       | 75869        | 6.000018020e-01 | 2.5154e-01      | 1.4115e-01     | 3.9269e-01       | n/a            |
